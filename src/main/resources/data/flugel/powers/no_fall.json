@@ -1,0 +1,5 @@
+{
+  "type": "apoli:invulnerability",
+  "damage_condition": {"type": "apoli:name", "name": "fall"},
+  "hidden": true
+}

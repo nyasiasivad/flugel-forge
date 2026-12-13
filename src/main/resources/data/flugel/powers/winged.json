@@ -1,0 +1,15 @@
+{
+  "type": "apoli:effect",
+  "effects": [
+    {
+      "effect": "flugel:winged",
+      "duration": 400,
+      "amplifier": 0,
+      "is_ambient": true,
+      "show_particles": false,
+      "show_icon": false
+    }
+  ],
+  "name": "Wings and Halo",
+  "description": "Angel wings and a glowing halo mark you as a being of the sky."
+}

@@ -1,0 +1,20 @@
+{
+  "powers": [
+    "flugel:flight",
+    "flugel:winged",
+    "flugel:flight_hunger",
+    "flugel:no_fall",
+    "flugel:magic_affinity",
+    "flugel:fragile",
+    "flugel:holy_ray",
+    "flugel:scythe_on_choose",
+    "flugel:summon_scythe"
+  ],
+  "icon": {
+    "item": "minecraft:feather"
+  },
+  "order": 11,
+  "impact": 3,
+  "name": "Flügel",
+  "description": "A winged being of the sky. Masters of flight and magic, but frail."
+}

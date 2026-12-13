@@ -1,0 +1,10 @@
+{
+  "type": "apoli:attribute",
+  "modifier": {
+    "attribute": "minecraft:generic.max_health",
+    "operation": "addition",
+    "value": -6.0
+  },
+  "name": "Fragile Body",
+  "description": "Your body is delicate. You have 3 fewer hearts."
+}

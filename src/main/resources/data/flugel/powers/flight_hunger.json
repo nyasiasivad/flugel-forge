@@ -1,0 +1,7 @@
+{
+  "type": "apoli:exhaust",
+  "interval": 20,
+  "exhaustion": 0.5,
+  "hidden": true,
+  "condition": {"type": "apoli:creative_flying"}
+}

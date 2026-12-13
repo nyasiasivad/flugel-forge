@@ -1,0 +1,5 @@
+{
+  "type": "apoli:action_on_callback",
+  "entity_action_chosen": {"type": "apoli:execute_command", "command": "function flugel:give_scythe"},
+  "hidden": true
+}

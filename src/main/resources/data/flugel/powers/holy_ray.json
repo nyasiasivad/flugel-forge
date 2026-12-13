@@ -1,0 +1,9 @@
+{
+  "type": "apoli:active_self",
+  "entity_action": {"type": "apoli:execute_command", "command": "function flugel:holy_ray"},
+  "cooldown": 100,
+  "key": {"key": "key.origins.primary_active"},
+  "hud_render": {"should_render": true},
+  "name": "Holy Ray",
+  "description": "Press your Primary Ability key to fire a beam of light that deals heavy magic damage to everything in a long line."
+}
