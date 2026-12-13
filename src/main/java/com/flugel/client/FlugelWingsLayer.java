@@ -110,7 +110,7 @@ public class FlugelWingsLayer extends RenderLayer<AbstractClientPlayer, PlayerMo
         float sweep; // how far back the wings are swept (radians)
         if (player.getAbilities().flying) {
             sweep = 0.35f + 0.35f * Mth.sin(ageInTicks * 0.4f);
-        } else if (!player.isOnGround()) {
+        } else if (!player.onGround()) {
             sweep = 0.30f + 0.12f * Mth.sin(ageInTicks * 0.25f);
         } else {
             sweep = 0.22f + 0.04f * Mth.sin(ageInTicks * 0.07f);
